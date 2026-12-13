@@ -1,4 +1,4 @@
-"""Print the configuration excuse and save it as the competition entry."""
+"""Save and print the one-line configuration comedy entry."""
 
 from pathlib import Path
 
@@ -6,9 +6,9 @@ ENTRY_LINE = "Hello world failed code review for a magic string, so I made it co
 
 
 def main() -> None:
-    output_file = Path("/output/entry.txt")
-    output_file.parent.mkdir(parents=True, exist_ok=True)
-    output_file.write_text(ENTRY_LINE + "\n", encoding="utf-8")
+    output_dir = Path("/output")
+    output_dir.mkdir(parents=True, exist_ok=True)
+    (output_dir / "entry.txt").write_text(ENTRY_LINE + "\n", encoding="utf-8")
     print(ENTRY_LINE)
 
 
